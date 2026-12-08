@@ -117,9 +117,7 @@ label.lbl{display:block;font-size:14px;margin:0 0 6px;color:var(--ink2)}
 .net-note{margin-top:14px;padding:10px 12px;border:2px dashed var(--border);border-radius:12px;font-size:13px;line-height:1.4;color:var(--ink2)}
 .net-note b{color:var(--ink)}
 .net-note code{background:var(--paper2);padding:1px 6px;border-radius:6px}
-.mode-pick{display:flex;gap:8px;margin-bottom:12px}
-.mode-pick .btn{flex:1;font-size:15px;padding:9px 6px;background:var(--white)}
-.mode-pick .btn.on{background:var(--teal)}
+
 .topbar-mini{position:absolute;top:12px;right:12px;display:flex;gap:8px;z-index:50}
 .round-btn{width:44px;height:44px;border-radius:50%;border:3px solid var(--border);background:var(--white);box-shadow:0 3px 0 var(--shadow-c);font-size:20px;display:grid;place-items:center;padding:0}
 
@@ -178,38 +176,9 @@ label.lbl{display:block;font-size:14px;margin:0 0 6px;color:var(--ink2)}
 .game-body{max-width:960px;margin:0 auto;padding:14px}
 .prompt-box{text-align:center;margin:6px 0 12px}
 .prompt-box .cap{font-size:14px;color:var(--ink2);margin-bottom:4px}
-.prompt-box .txt{font-family:'Bagel Fat One',system-ui,sans-serif;font-size:clamp(24px,5vw,40px);line-height:1.1;background:var(--sun);display:inline-block;padding:8px 18px;border:3px solid var(--border);border-radius:14px;box-shadow:var(--shadow);transform:rotate(-1deg);max-width:100%;word-break:break-word}
-.write-card{max-width:640px;margin:20px auto}
-.write-card textarea{width:100%;min-height:96px;resize:none;padding:14px;border:3px solid var(--border);border-radius:14px;font-size:22px;background:var(--white)}
-.write-card .under{display:flex;justify-content:space-between;font-size:13px;color:var(--ink2);margin:6px 2px 12px}
-.draw-layout{display:grid;grid-template-columns:auto 1fr;gap:10px}
-@media(max-width:700px){.draw-layout{grid-template-columns:1fr}}
-.tools{display:flex;flex-direction:column;gap:8px;background:var(--white);border:3px solid var(--border);border-radius:14px;padding:8px;box-shadow:0 4px 0 var(--shadow-c);align-self:start}
-@media(max-width:700px){.tools{flex-direction:row;flex-wrap:wrap;justify-content:center}}
-.tool svg{pointer-events:none;display:block}
-.tool{color:var(--ink);width:46px;height:46px;border:3px solid var(--border);border-radius:12px;background:var(--paper2);display:grid;place-items:center;font-size:22px;padding:0;position:relative}
-.tool.on{background:var(--sun);box-shadow:0 3px 0 var(--shadow-c);transform:translateY(-2px)}
-.tool[disabled]{opacity:.35}
-.canvas-wrap{position:relative;border:4px solid var(--border);border-radius:14px;background:#fff;box-shadow:var(--shadow);overflow:hidden;touch-action:none;line-height:0}
-.canvas-wrap canvas{width:100%;height:auto;display:block;touch-action:none;cursor:crosshair;background:#fff}
-.canvas-wrap.tiny{max-width:300px;margin:0 auto}
+
 .mode-tag{margin:10px auto 0;text-align:center;font-size:14px;background:var(--white);border:3px dashed var(--border);border-radius:12px;padding:6px 12px;width:fit-content;max-width:100%}
-.mode-tag.done{background:var(--teal);border-style:solid}
-.faded{opacity:0!important;filter:blur(8px);transition:opacity .9s ease,filter .9s ease;pointer-events:none}
-.see-img.blurry img,.see-img.blurry canvas{filter:blur(var(--bl,14px));transition:filter .15s linear}
-.see-img.blurry,.see-img.blurry *{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-user-drag:none}
-.see-img.blurry canvas{pointer-events:none}
-.canvas-wrap.blind::after{content:"🙈 Kör mod: çizimini göremezsin!";position:absolute;inset:0;display:grid;place-items:center;background:var(--ink);color:var(--paper);font-family:'Bagel Fat One',system-ui,sans-serif;font-size:clamp(20px,4vw,32px);line-height:1.2;text-align:center;padding:20px;pointer-events:none;opacity:1}
-.canvas-wrap.blind.reveal::after{display:none}
-.palette{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
-.pc{width:34px;height:34px;border:3px solid var(--border);border-radius:50%;padding:0}
-.pc.sel{box-shadow:0 0 0 3px var(--paper),0 0 0 6px var(--ink);transform:scale(1.05)}
-.pc.custom{background:conic-gradient(red,yellow,lime,aqua,blue,magenta,red);position:relative;overflow:hidden}
-.pc.custom input{position:absolute;inset:-10px;opacity:0;cursor:pointer;width:60px;height:60px}
-.size-row{display:flex;align-items:center;gap:10px;margin-top:10px;background:var(--white);border:3px solid var(--border);border-radius:14px;padding:8px 14px;box-shadow:0 4px 0 var(--shadow-c)}
-.size-row input[type=range]{flex:1;accent-color:var(--rose)}
-.size-dot{width:34px;height:34px;display:grid;place-items:center}
-.size-dot i{display:block;border-radius:50%;background:var(--ink)}
+
 .done-bar{display:flex;gap:10px;margin-top:14px}
 .done-bar .btn{flex:1}
 .waitbox{max-width:560px;margin:40px auto;text-align:center}
@@ -221,8 +190,6 @@ label.lbl{display:block;font-size:14px;margin:0 0 6px;color:var(--ink2)}
 .dot .av svg{width:100%;height:100%}
 .dot.ok{background:var(--teal)}
 .dot.ok::after{content:"✓";font-weight:900}
-.see-img{border:4px solid var(--border);border-radius:14px;background:#fff;box-shadow:var(--shadow);overflow:hidden;max-width:560px;margin:0 auto;line-height:0}
-.see-img img,.see-img canvas{width:100%;height:auto;display:block}
 
 /* ============ REVEAL ============ */
 .rev-head{text-align:center;margin:10px 0 18px}
@@ -237,18 +204,7 @@ label.lbl{display:block;font-size:14px;margin:0 0 6px;color:var(--ink2)}
 .link .who .av{width:48px;height:48px;border-radius:50%;overflow:hidden;border:3px solid var(--border);background:var(--paper2)}
 .link .who .av svg{width:100%;height:100%}
 .link .bubble{flex:1;min-width:0}
-.link.text .bubble{background:var(--white);border:3px solid var(--border);border-radius:6px 18px 18px 18px;padding:12px 16px;box-shadow:0 4px 0 var(--shadow-c);font-size:20px;word-break:break-word}
-.link.text.first .bubble{background:var(--sun);font-family:'Bagel Fat One',system-ui,sans-serif;font-size:24px}
-.link.draw .bubble{border:3px solid var(--border);border-radius:6px 18px 18px 18px;background:#fff;box-shadow:0 4px 0 var(--shadow-c);overflow:hidden;line-height:0}
-.link.draw img{width:100%;display:block}
-.dl-btn{position:absolute;top:8px;right:8px;width:38px;height:38px;border-radius:50%;border:3px solid var(--border);background:var(--sun);box-shadow:0 3px 0 var(--shadow-c);display:grid;place-items:center;padding:0;line-height:0;opacity:.95}
-.dl-btn:hover{background:var(--teal);transform:translateY(-1px)}
-.dl-btn:active{transform:translateY(2px);box-shadow:none}
-.dl-btn svg{pointer-events:none}
-.link.draw .bubble{position:relative}
-.link.draw .bubble .dl-btn{opacity:0;transition:opacity .15s}
-.link.draw .bubble:hover .dl-btn,.link.draw .bubble:focus-within .dl-btn{opacity:1}
-@media(hover:none){.link.draw .bubble .dl-btn{opacity:.95}}
+
 .link.skipped .bubble{padding:14px;text-align:center;font-size:15px;color:var(--ink2);border:3px dashed var(--border);border-radius:14px;background:transparent}
 .dl-row{display:flex;gap:10px;width:100%;justify-content:center;flex-wrap:wrap;margin-top:4px}
 .rev-controls{display:flex;gap:10px;max-width:640px;margin:20px auto;justify-content:center;flex-wrap:wrap}
@@ -257,7 +213,6 @@ label.lbl{display:block;font-size:14px;margin:0 0 6px;color:var(--ink2)}
 .album-tab .av{width:28px;height:28px;border-radius:50%;overflow:hidden;border:2px solid var(--border)}
 .album-tab .av svg{width:100%;height:100%}
 .album-tab.on{background:var(--rose);color:#fff}
-
 
 /* ============ SES PANELİ ============ */
 .snd-panel{position:fixed;top:64px;right:12px;width:min(330px,calc(100vw - 24px));z-index:60;display:none;padding:16px 18px}
@@ -277,7 +232,6 @@ label.lbl{display:block;font-size:14px;margin:0 0 6px;color:var(--ink2)}
 .priv b{color:var(--ink)}
 #mp3File{display:none}
 
-
 #screen-lobby,#screen-reveal{padding-top:66px}
 @media(max-width:600px){
   .topbar-mini{top:8px;right:8px;gap:6px}
@@ -288,24 +242,19 @@ label.lbl{display:block;font-size:14px;margin:0 0 6px;color:var(--ink2)}
   .snd-panel{top:54px}
 }
 
-
 /* ===== Kontrast & koyu mod cilası (WCAG AA) ===== */
 /* Renkli (sarı/turkuaz/pembe) zemin üzerindeki yazı sabit koyudur; nötr zeminler temadan yazı rengini alır.
    Her seçici YALNIZCA o öğenin renkli olduğu durumu hedefler. */
 .pl.me,.pl.me .nm,
 .mode.sel,.mode.sel .t,.mode.sel .d,.mode.sel .e,
-.chain-pick .btn.on,
-.tool.on,.tool.on svg,
-.link.text.first .bubble,.prompt-box .txt,
-.mode-tag.done,.dot.ok,
+.chain-pick .btn.on,.dot.ok,
 .snd-row .tg.on,
 .face-opt.sel,
-.dl-btn,.dl-btn svg,
 .avatar-nav .btn:not(.ghost){color:var(--on-color)}
 .album-tab.on{background:var(--rose);color:var(--on-rose)}
 /* nötr yüzeyli öğeler: yazı temadan gelir */
 .chain-pick .btn:not(.on),.snd-row .tg:not(.on),.album-tab:not(.on),.mode-tag:not(.done),
-.avatar-nav .btn.ghost,.adm-btn,.tool:not(.on){color:var(--ink)}
+.avatar-nav .btn.ghost,.adm-btn{color:var(--ink)}
 .adm-btn:hover{color:var(--on-color)}
 .btn:disabled{opacity:.55}
 #mp3Clear:disabled{color:var(--ink2);opacity:.75}
@@ -328,16 +277,13 @@ label.lbl{display:block;font-size:14px;margin:0 0 6px;color:var(--ink2)}
 :root[data-theme="dark"] .mode.sel .d{color:var(--on-color)}
 :root[data-theme="dark"] .btn.ghost{background:var(--paper2)}
 :root[data-theme="dark"] .btn.ghost:hover{background:#232C55}
-:root[data-theme="dark"] .tool{background:var(--paper2);color:var(--ink)}
-:root[data-theme="dark"] .tool.on{background:var(--sun);color:var(--on-color)}
-:root[data-theme="dark"] .tools,:root[data-theme="dark"] .size-row{background:var(--white)}
+
 :root[data-theme="dark"] .face-opt{background:var(--paper2)}
 :root[data-theme="dark"] .face-opt.sel{background:var(--sun)}
 :root[data-theme="dark"] .avatar-big{background:var(--paper2)}
 :root[data-theme="dark"] .round-btn{background:var(--white);color:var(--ink)}
 :root[data-theme="dark"] .album-tab:not(.on),:root[data-theme="dark"] .rev-owner,:root[data-theme="dark"] .dot:not(.ok),:root[data-theme="dark"] .mode-tag:not(.done){background:var(--paper2)}
-:root[data-theme="dark"] .link.text .bubble{background:var(--white)}
-:root[data-theme="dark"] .link.text.first .bubble{background:var(--sun)}
+
 :root[data-theme="dark"] .link.skipped .bubble{border-color:var(--border);background:transparent}
 :root[data-theme="dark"] .game-top{background:var(--sunk);border-bottom:3px solid var(--border);color:var(--ink)}
 :root[data-theme="dark"] .timer-bar{background:rgba(255,255,255,.08);border-color:var(--border)}
@@ -353,31 +299,26 @@ label.lbl{display:block;font-size:14px;margin:0 0 6px;color:var(--ink2)}
 :root[data-theme="dark"] .net-note b{color:var(--ink)}
 :root[data-theme="dark"] .net-note code{background:var(--sunk);color:var(--ink)}
 :root[data-theme="dark"] .priv{border-color:var(--border)}
-:root[data-theme="dark"] .write-card textarea{background:var(--sunk);border-color:var(--border);color:var(--ink)}
-:root[data-theme="dark"] .write-card textarea::placeholder{color:#8590BD}
-:root[data-theme="dark"] .see-img,:root[data-theme="dark"] .canvas-wrap{border-color:var(--border)}
-:root[data-theme="dark"] .palette .pc{border-color:var(--ink2)}
-:root[data-theme="dark"] .pc.sel{box-shadow:0 0 0 3px var(--paper),0 0 0 6px var(--ink)}
+
 :root[data-theme="dark"] .sw.sel{box-shadow:0 0 0 3px var(--paper),0 0 0 6px var(--ink)}
 :root[data-theme="dark"] select.field{color:var(--ink)}
 :root[data-theme="dark"] select.field option{background:var(--white);color:var(--ink)}
 :root[data-theme="dark"] input[type=range]{accent-color:var(--rose)}
 :root[data-theme="dark"] .chain-pick .btn:not(.on){background:var(--paper2)}
 :root[data-theme="dark"] .chain-pick .btn.on{background:var(--teal)}
-:root[data-theme="dark"] .waitbox,:root[data-theme="dark"] .write-card{background:var(--white)}
+:root[data-theme="dark"] .waitbox{background:var(--white)}
 :root[data-theme="dark"] .modal .card{border-color:var(--border)}
 :root[data-theme="dark"] .prompt-box .cap{color:var(--ink2)}
 :root[data-theme="dark"] ::selection{background:var(--sun);color:var(--on-color)}
 :root[data-theme="dark"] .album-tab.on{background:var(--rose)}
 :root[data-theme="dark"] .snd-row .tg.on{background:var(--teal)}
-:root[data-theme="dark"] .mode-tag.done,:root[data-theme="dark"] .dot.ok{background:var(--teal)}
+:root[data-theme="dark"] .dot.ok{background:var(--teal)}
 /* ----- Koyu tema: logo. "B" ve diğer harfler koyu zeminde kaybolmasın ----- */
 :root[data-theme="dark"] .logo .word span{-webkit-text-stroke:3px #05081A;text-shadow:0 5px 0 #05081A}
 :root[data-theme="dark"] .logo .word span:nth-child(4),:root[data-theme="dark"] .logo .word span:nth-child(8){color:#F4EEE0}
 :root[data-theme="dark"] .tagline{color:var(--ink2)}
 /* ----- Açık temada da düzeltilen küçük kontrast sorunları ----- */
 #plCount{color:var(--ink2)!important;opacity:1!important}
-
 
 /* ===== Kaydırma çubuğu: temaya uyumlu (sayfa + modal + yüz seçici) ===== */
 :root{--sb-track:transparent;--sb-thumb:#b9ad95;--sb-thumb-hover:#9a8e76}
@@ -414,11 +355,8 @@ body.ingame .topbar-mini{position:fixed;top:auto;bottom:14px;right:12px}
 .logo .word span:nth-child(9){color:var(--rose);transform:rotate(-4deg)}
 .logo .word span:nth-child(10){color:var(--sun);transform:rotate(4deg)}
 .stage{position:relative;max-width:480px;margin:0 auto;border:4px solid var(--border);border-radius:14px;box-shadow:var(--shadow);overflow:hidden;background:#1E2A4A;line-height:0}
-.stage video,#preview{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#000}
-#preview{border:3px solid var(--border);border-radius:14px;margin-bottom:8px}
-video.mirror,#preview{transform:scaleX(-1)}
-#preview[hidden],#btnPerm[hidden],.rec-tag[hidden]{display:none}
-.mic-face{height:170px;display:grid;place-items:center;font-size:80px;line-height:1}
+.stage video,video.mirror,.rec-tag[hidden]{display:none}
+
 .count{position:absolute;inset:0;display:grid;place-items:center;font:400 90px 'Bagel Fat One',system-ui,sans-serif;color:#fff;line-height:1;pointer-events:none;text-shadow:0 5px 0 #000}
 .rec-tag{position:absolute;top:10px;left:10px;background:var(--rose);color:var(--on-rose);border-radius:8px;padding:4px 10px;line-height:1.2}
 .stage.blind video{opacity:0}
@@ -428,6 +366,9 @@ video.mirror,#preview{transform:scaleX(-1)}
 .link .bubble.media .btn.save{flex:0 0 auto}
 .rev-controls .dl-row{flex-wrap:wrap}
 .rev-controls .dl-row .btn{flex:1 1 200px}
+.show-card{text-align:center}
+.show-card video{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:#000;display:block}
+.show-card .credit{margin:12px 0;font-size:18px}
 </style>
 </head>
 <body>
@@ -481,9 +422,6 @@ video.mirror,#preview{transform:scaleX(-1)}
       </div>
       <div class="card tilt2">
         <h3 style="font-size:28px;margin-bottom:12px">Oyuna gir</h3>
-        <video id="preview" autoplay muted playsinline hidden></video>
-        <button class="btn teal big" id="btnPerm" style="margin-bottom:8px">📷🎤 Kamera ve mikrofonu aç</button>
-        <div class="net-note" id="permMsg" style="margin-bottom:10px">Canlı yayın yok: sadece oyunda kaydettiğin kısa klipler odadakilere gider.</div>
         <input class="field" id="inPassCreate" maxlength="20" placeholder="Oda şifresi (isteğe bağlı)" autocomplete="off" aria-label="Oda şifresi (isteğe bağlı)" style="margin-bottom:10px">
         <button class="btn rose big" id="btnCreate">Oda kur</button>
         <div class="or-sep">— veya kodla katıl —</div>
@@ -528,10 +466,10 @@ video.mirror,#preview{transform:scaleX(-1)}
           <div class="chain-hint" id="chainHint"></div>
         </div>
         <div class="settings-row" id="settingsRow">
-          <div><label class="lbl" for="setDraw">Kayıt süresi</label>
-            <select class="field" id="setDraw"><option value="30">30 sn</option><option value="60" selected>60 sn</option><option value="90">90 sn</option><option value="120">120 sn</option><option value="0">Sınırsız</option></select></div>
-          <div><label class="lbl" for="setWrite">Yazma süresi</label>
-            <select class="field" id="setWrite"><option value="20">20 sn</option><option value="30" selected>30 sn</option><option value="45">45 sn</option><option value="60">60 sn</option><option value="0">Sınırsız</option></select></div>
+          <div><label class="lbl" for="setMime">Mimik süresi</label>
+            <select class="field" id="setMime"><option value="30">30 sn</option><option value="60" selected>60 sn</option><option value="90">90 sn</option><option value="0">Sınırsız</option></select></div>
+          <div><label class="lbl" for="setVoice">Seslendirme süresi</label>
+            <select class="field" id="setVoice"><option value="30">30 sn</option><option value="60" selected>60 sn</option><option value="90">90 sn</option><option value="0">Sınırsız</option></select></div>
         </div>
         <div style="margin-top:16px"><button class="btn rose big" id="btnStart">Oyunu başlat</button></div>
         <div class="hint-host" id="hintHost"></div>
@@ -568,11 +506,10 @@ video.mirror,#preview{transform:scaleX(-1)}
   <div class="card">
     <h3>Nasıl oynanır?</h3>
     <ul>
-      <li>Herkes gizli bir cümle yazar.</li>
-      <li><b>Ses sende:</b> gelen cümleyi mikrofona seslerle anlatırsın.</li>
-      <li><b>Mimik sende:</b> bir sonraki kişi o sesi duyarken kamerada mimik yapar.</li>
-      <li>Sıradaki kişi sessiz videoya bakıp ne olduğunu <b>tahmin edip yazar</b>.</li>
-      <li>Zincir böyle sürer. En sonda albümler açılır, videolar dublajlı oynar.</li>
+      <li>Oda kur ya da kodla katıl. Kamera ve mikrofon izni ver.</li>
+      <li><b>Mimik sende:</b> kameraya bir mimik yap.</li>
+      <li><b>Ses sende:</b> başkasının mimiğini izleyip seslendir.</li>
+      <li>Sonunda dublajlı videolar herkese gösterilir.</li>
     </ul>
     <button class="btn big" onclick="$('#helpModal').classList.remove('show')">Anladım</button>
   </div>
@@ -597,7 +534,7 @@ video.mirror,#preview{transform:scaleX(-1)}
 
 <script>
 /* =========================================================
-   Ses Bende, Mimik Sende — ÇizBozz altyapısı
+   Ses Bende, Mimik Sende
    Ağ: PeerJS (WebRTC) yıldız topoloji — host merkezi.
    Yerel mod: BroadcastChannel (aynı tarayıcı sekmeleri).
    ========================================================= */
@@ -692,26 +629,19 @@ let room=null;           // HERKESTE: arayüzün okuduğu görünüm (aynı)
 let HOST=null;           // SADECE host'ta: yetkili tam durum (albümler dahil)
 let myId=null;
 const S={ // oyun içi yerel durum
-  tool:'pen', color:'#1E2A4A', size:6, strokes:[], redo:[], drawing:false,
-  timerEnd:0, timerTotal:0, timerHandle:null, submitted:false, phase:null
+  timerHandle:null, submitted:false, phase:null
 };
 
 /* ---------- Modlar ---------- */
 const MODES=[
- {id:'normal', e:'🎭', t:'Normal',    d:'Yaz → ses → mimik → tahmin et…'},
- {id:'ses',    e:'🎤', t:'Sadece ses', d:'Yaz → sesle anlat → duyduğunu tahmin et…'},
- {id:'mimik',  e:'🤫', t:'Sessiz',     d:'Ses yok: yaz → mimik yap → tahmin et…'},
- {id:'sozlu',  e:'🗣️', t:'Sözlü',      d:'Ses turunda konuşmak serbest.'},
- {id:'sincap', e:'🐿️', t:'Sincap',     d:'Herkesin sesi incecik çıkar.'},
- {id:'dev',    e:'👹', t:'Dev',        d:'Herkesin sesi kalın çıkar.'},
- {id:'kor',    e:'🙈', t:'Kör',        d:'Mimik yaparken kendini göremezsin.'},
- {id:'tekhak', e:'☝️', t:'Tek hak',    d:'Tekrar kayıt yok.'},
- {id:'simsek', e:'⚡', t:'Şimşek',     d:'Ses ve mimik için sadece 4 saniye.'},
- {id:'karma',  e:'🎲', t:'Karma',      d:'Her zincire rastgele bir mod!'},
+ {id:'normal', e:'🎭', t:'Normal',  d:'Mimik yap → başkası seslendirsin → herkese göster.'},
+ {id:'sincap', e:'🐿️', t:'Sincap',  d:'Sesler incecik, video hızlı.'},
+ {id:'dev',    e:'👹', t:'Dev',     d:'Sesler kalın, video ağır.'},
+ {id:'kor',    e:'🙈', t:'Kör',     d:'Mimik yaparken kendini göremezsin.'},
+ {id:'tekhak', e:'☝️', t:'Tek hak', d:'Tekrar kayıt yok.'},
+ {id:'simsek', e:'⚡', t:'Şimşek',  d:'Mimik için sadece 4 saniye.'},
+ {id:'karma',  e:'🎲', t:'Karma',   d:'Her videoya rastgele bir mod!'},
 ];
-const MODE_ICONS={};
-function modeIcon(m){ return MODE_ICONS[m.id]||m.e; }
-const PROMPTS=['Dişçide uyuyakalan aslan','Sinirli bir yumurta','Limon yiyen bebek','Trafikte kalan inek','Fare gören fil','Çok acı biber yiyen dede','Hapşıran ejderha','Sabah alarmı duyan kedi','Soğuk denize giren penguen','Piyango kazanan balık','Karanlıkta ses duyan hayalet','Ayağını sehpaya çarpan robot','Roket süren nine','Dondurmasını düşüren çocuk','Arıdan kaçan ayı','İnterneti kesilen uzaylı'];
 
 /* ---------- Yardımcı: ekran ---------- */
 function show(id){ $$('.screen').forEach(s=>s.classList.remove('active')); $('#screen-'+id).classList.add('active'); document.body.classList.toggle('ingame',id==='game'); window.scrollTo(0,0); }
@@ -812,19 +742,6 @@ function noise(dur,{vol=.15,when=0,hp=800,dest=null}={}){
   const g=AUD.ctx.createGain(); g.gain.value=vol;
   src.connect(f); f.connect(g); g.connect(dest||AUD.sfxG); src.start(t0);
 }
-/* Fırça: çizim sırasında saniyede onlarca ses nesnesi yaratmamak için kalıcı tampon kullanılır */
-let _brushBuf=null, _lastBrushAt=0;
-function brushTick(){
-  if(!AUD.ctx) return;
-  const now=AUD.ctx.currentTime; if(now-_lastBrushAt<.12) return; _lastBrushAt=now;   // en fazla ~8 kez/sn
-  if(!_brushBuf){
-    const n=Math.floor(AUD.ctx.sampleRate*.05), b=AUD.ctx.createBuffer(1,n,AUD.ctx.sampleRate), d=b.getChannelData(0);
-    for(let i=0;i<n;i++) d[i]=(Math.random()*2-1)*Math.pow(1-i/n,2)*.35;
-    _brushBuf=b;
-  }
-  const src=AUD.ctx.createBufferSource(); src.buffer=_brushBuf; src.playbackRate.value=.9+Math.random()*.2;
-  const g=AUD.ctx.createGain(); g.gain.value=.5; src.connect(g); g.connect(AUD.sfxG); src.start(now);
-}
 const SFX={
   click:()=>tone(520,.07,{type:'square',vol:.12}),
   pop:()=>{ tone(380,.09,{type:'sine',vol:.28,slideTo:760}); },
@@ -837,10 +754,8 @@ const SFX={
   next:()=>{ tone(600,.1,{type:'triangle',vol:.25}); tone(800,.12,{type:'triangle',vol:.25,when:.08}); },
   reveal:()=>{ noise(.18,{vol:.1,hp:1500}); tone(300,.35,{type:'sawtooth',vol:.14,slideTo:900}); },
   fanfare:()=>{ [523,659,784,1047].forEach((f,i)=>tone(f,.28,{type:'triangle',vol:.28,when:i*.11})); tone(1047,.7,{type:'sine',vol:.22,when:.5}); },
-  brush:()=>brushTick(),
   err:()=>{ tone(200,.18,{type:'sawtooth',vol:.2,slideTo:120}); },
   undo:()=>tone(420,.08,{type:'triangle',vol:.2,slideTo:280}),
-  fill:()=>{ noise(.14,{vol:.09,hp:700}); tone(300,.16,{type:'sine',vol:.18,slideTo:520}); }
 };
 function sfx(n){ if(!AUD.sfxOn||S.recording) return; audInit(); if(!AUD.ctx) return; try{ SFX[n]&&SFX[n](); }catch(e){} }
 
@@ -1110,7 +1025,7 @@ function peerClientOpen(code,onMsg,onDisc){
    ========================================================= */
 function newRoom(code){
   return { code, hostId:null, phase:'lobby', mode:'normal',
-    settings:{draw:60,write:30,chains:1},
+    settings:{mime:60,voice:60,chains:1},
     players:[],            // {id,name,avatar,connected,dev}
     bans:[],               // [{dev,name}]  (yalnızca host'ta tutulur)
     order:[], albums:[], round:0, totalRounds:0, roundKind:'', roundMode:'normal',
@@ -1323,16 +1238,16 @@ function renderLobby(){
   const host = isHost;
   $('#modes').innerHTML=MODES.map(m=>`
     <button class="mode ${room.mode===m.id?'sel':''}" data-m="${m.id}" ${host?'':'disabled'}>
-      <span class="e">${modeIcon(m)}</span><span class="t">${m.t}</span><span class="d">${m.d}</span>
+      <span class="e">${m.e}</span><span class="t">${m.t}</span><span class="d">${m.d}</span>
     </button>`).join('');
   if(host) $$('#modes .mode').forEach(b=>b.onclick=()=>{ HOST.mode=b.dataset.m; hostBroadcastRoom(); sfx('pop'); });
-  $('#setDraw').value=room.settings.draw; $('#setWrite').value=room.settings.write;
+  $('#setMime').value=room.settings.mime; $('#setVoice').value=room.settings.voice;
   const K=room.settings.chains||1;
   $$('#chainPick .btn').forEach(b=>{ b.classList.toggle('on',+b.dataset.c===K); b.setAttribute('aria-checked',+b.dataset.c===K); b.disabled=!host; });
   $('#chainHint').textContent = K===1
     ? 'Her oyuncu her turda 1 zincir üzerinde çalışır.'
     : 'Her turda herkes '+K+' farklı zincirde çalışır'+(ps.length>=2?'. Toplam '+(K*ps.length)+' albüm çıkar.':'. Albüm sayısı oyuncu sayısına göre artar.');
-  $('#setDraw').disabled=!host; $('#setWrite').disabled=!host;
+  $('#setMime').disabled=!host; $('#setVoice').disabled=!host;
   $('#btnStart').style.display=host?'':'none';
   $('#btnStart').disabled=ps.length<2 && !(location.hash==='#solo');
   $('#hintHost').textContent = host
@@ -1340,8 +1255,8 @@ function renderLobby(){
     : 'Oda sahibi oyunu başlatınca oyun başlar…';
 }
 $$('#chainPick .btn').forEach(b=>b.onclick=()=>{ if(isHost){ HOST.settings.chains=+b.dataset.c; hostBroadcastRoom(); sfx('pop'); } });
-$('#setDraw').onchange=e=>{ if(isHost){ HOST.settings.draw=+e.target.value; hostBroadcastRoom(); } };
-$('#setWrite').onchange=e=>{ if(isHost){ HOST.settings.write=+e.target.value; hostBroadcastRoom(); } };
+$('#setMime').onchange=e=>{ if(isHost){ HOST.settings.mime=+e.target.value; hostBroadcastRoom(); } };
+$('#setVoice').onchange=e=>{ if(isHost){ HOST.settings.voice=+e.target.value; hostBroadcastRoom(); } };
 async function copyText(text){
   try{ if(navigator.clipboard && window.isSecureContext){ await navigator.clipboard.writeText(text); return true; } }catch(e){}
   // yedek: gizli textarea + execCommand
@@ -1358,7 +1273,6 @@ $('#btnCopy').onclick=async()=>{
   else { window.prompt('Kodu kopyala (Ctrl+C):',room.code); }
 };
 $('#btnLeave').onclick=()=>leaveRoom();
-$('#btnPerm').onclick=ensureMedia;
 $('#btnCreate').onclick=async()=>{ if(await ensureMedia()) createRoom(); };
 $('#btnJoin').onclick=async()=>{ if(await ensureMedia()) joinRoom(); };
 $('#inCode').addEventListener('keydown',e=>{ if(e.key==='Enter') $('#btnJoin').click(); });
@@ -1381,17 +1295,15 @@ function hostStartGame(){
   // K*N albüm: albüm (k*N + i) -> oyuncu i, k. zincirini başlatır
   HOST.albums=[];
   for(let k=0;k<K;k++) HOST.order.forEach(id=>HOST.albums.push({owner:id,links:[],chain:k,mode:pickChainMode()}));
-  HOST.totalRounds=Math.max(cycleFor().length+1,n);
+  HOST.totalRounds=2;   // 1) mimik  2) seslendirme
   HOST.round=0;
   HOST.phase='play';
   hostBeginRound();
   sfx('start');
 }
 
-const CYCLES={ses:['voice','guess'], mimik:['mime','guess']};
-function cycleFor(){ return CYCLES[HOST.mode]||['voice','mime','guess']; }
-function roundKindFor(round){ const c=cycleFor(); return round===0?'write':c[(round-1)%c.length]; }
-const KARMA_POOL=['normal','sozlu','sincap','dev','kor','tekhak','simsek'];
+function roundKindFor(round){ return round===0?'mime':'voice'; }
+const KARMA_POOL=['normal','sincap','dev','kor','tekhak','simsek'];
 function pickChainMode(){
   if(HOST.mode!=='karma') return HOST.mode;
   return KARMA_POOL[rnd(KARMA_POOL.length)];
@@ -1406,22 +1318,17 @@ function slotAssign(pid,slot){
   const i=HOST.order.indexOf(pid);
   const albumIdx=albumFor(i,slot);
   const album=HOST.albums[albumIdx];
-  const prev=album.links.length?album.links[album.links.length-1]:null;
-  const kind=HOST.roundKind;
-  const lastText=[...album.links].reverse().find(l=>l.type==='text'&&!l.skipped);
-  const needs=kind==='mime'||kind==='guess';
-  return {t:'assign',round:HOST.round,total:HOST.totalRounds,kind,rmode:album.mode||HOST.mode,
+  const m=album.links[0];
+  return {t:'assign',round:HOST.round,total:HOST.totalRounds,kind:HOST.roundKind,rmode:album.mode||HOST.mode,
     duration:HOST.duration,endsAt:HOST.endsAt,slot,slots:HOST.chains,albumIdx,
-    text:lastText?lastText.data:'',
-    prev: needs&&prev?{type:prev.type,data:prev.data,fx:prev.fx}:null};
+    prev: HOST.roundKind==='voice'&&m?{data:m.data}:null};
 }
 function hostBeginRound(){
   HOST.roundKind=roundKindFor(HOST.round);
   HOST.submitted={};   // oyuncu -> tüm görevlerini bitirdi mi
   HOST.progress={};    // oyuncu -> kaç görev bitirdi
   const kind=HOST.roundKind;
-  const isRec=kind==='voice'||kind==='mime';
-  let dur=isRec?HOST.settings.draw:HOST.settings.write;
+  let dur=kind==='mime'?HOST.settings.mime:HOST.settings.voice;
   // Süre, her görev için ayrı ayrı değil tüm tur için geçerli olsun: görev sayısıyla çarp (en fazla 4 katı)
   HOST.perSlot=dur;
   HOST.duration=dur>0?dur*HOST.chains:0;
@@ -1434,17 +1341,15 @@ function hostBeginRound(){
     if(pid===myId) onAssign(msg); else hostSend(pid,msg);
   });
   clearTimeout(HOST._hostTimer);
-  if(HOST.duration>0) HOST._hostTimer=setTimeout(()=>hostForceEnd(),HOST.duration*1000+(isRec?9000:1800));
+  if(HOST.duration>0) HOST._hostTimer=setTimeout(()=>hostForceEnd(),HOST.duration*1000+9000);
 }
 
 /* Güvenlik: ağdan gelen veri doğrulanır (XSS + şişirme) */
-const MAX_TXT=90;
 function hostReceiveSubmit(from,msg){
   if(!HOST||HOST.phase!=='play'||!msg||typeof msg!=='object'||msg.round!==HOST.round) return;
-  const kind=HOST.roundKind, isRec=kind==='voice'||kind==='mime';
+  const kind=HOST.roundKind;
   if(msg.kind!==kind) return;
-  if(isRec){ msg={...msg,data:safeMedia(msg.data,kind),fx:FX[msg.fx]?msg.fx:'normal'}; msg.skipped=!msg.data; }
-  else { if(typeof msg.data!=='string') return; msg={...msg,data:msg.data.replace(/[\u0000-\u001f]/g,' ').slice(0,MAX_TXT)}; }
+  msg={...msg,data:safeMedia(msg.data,kind),fx:FX[msg.fx]?msg.fx:'normal'}; msg.skipped=!msg.data;
   if(HOST.submitted[from]) return;
   const idx=HOST.order.indexOf(from); if(idx<0) return;
   const done=HOST.progress[from]||0;
@@ -1452,7 +1357,7 @@ function hostReceiveSubmit(from,msg){
   if(slot>=HOST.chains) return;
   if(typeof msg.slot==='number' && msg.slot!==slot) return;   // yinelenen/eski gönderimi yok say
   const album=HOST.albums[albumFor(idx,slot)];
-  album.links.push({by:from,type:isRec?kind:'text',data:msg.data,fx:msg.fx,skipped:!!msg.skipped,round:HOST.round});
+  album.links.push({by:from,type:kind,data:msg.data,fx:msg.fx,skipped:!!msg.skipped,round:HOST.round});
   HOST.progress[from]=done+1;
   if(HOST.progress[from]>=HOST.chains){
     HOST.submitted[from]=true;
@@ -1475,7 +1380,7 @@ function hostForceEnd(){
   const kind=HOST.roundKind;
   HOST.order.forEach((pid,i)=>{
     for(let slot=HOST.progress[pid]||0; slot<HOST.chains; slot++){
-      HOST.albums[albumFor(i,slot)].links.push({by:pid,type:kind==='voice'||kind==='mime'?kind:'text',data:kind==='voice'||kind==='mime'?null:'(boş bıraktı)',skipped:true,round:HOST.round});
+      HOST.albums[albumFor(i,slot)].links.push({by:pid,type:kind,data:null,skipped:true,round:HOST.round});
     }
     HOST.progress[pid]=HOST.chains; HOST.submitted[pid]=true;
   });
@@ -1504,15 +1409,13 @@ const MEDIA_RE=/^data:(audio|video)\/(webm|mp4|ogg);base64,[A-Za-z0-9+\/]+={0,2}
 function safeMedia(d,kind){ return typeof d==='string' && d.length<=MAX_MEDIA && MEDIA_RE.test(d) && d.startsWith('data:'+(kind==='voice'?'audio':'video')) ? d : null; }
 async function ensureMedia(){
   if(stream && stream.getTracks().every(t=>t.readyState==='live')) return true;
-  const msg=$('#permMsg'), fail=m=>{ msg.textContent=m; toast(m); sfx('err'); return false; };
+  const fail=m=>{ showNetError('Kamera ve mikrofon gerekli',m); $('#neRetry').style.display='none'; return false; };
   if(!navigator.mediaDevices||!window.MediaRecorder) return fail('Bu tarayıcı kayıt desteklemiyor ya da sayfa https ile açılmamış.');
   try{
     stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user',width:{ideal:480},height:{ideal:360},frameRate:{ideal:20}},audio:true});
   }catch(e){
     return fail({NotAllowedError:'İzin verilmedi. Adres çubuğundaki kilitten kamera ve mikrofonu aç.',NotFoundError:'Kamera veya mikrofon bulunamadı.',NotReadableError:'Kamera başka bir uygulamada açık olabilir.'}[e.name]||('Kamera açılamadı: '+e.name));
   }
-  const v=$('#preview'); v.srcObject=stream; v.hidden=false;
-  $('#btnPerm').hidden=true; msg.textContent='✅ Kamera ve mikrofon hazır.';
   return true;
 }
 /* Kayıt ve oynatma sırasında oyun müziği susar (mikrofona karışmasın) */
@@ -1579,86 +1482,63 @@ function endTurn(){
   if(stop) stop();
   stopPlayback(); duck(false);
 }
-const CAPS={normal:'', sincap:'🐿️ Sincap modu: sesler incecik çıkar', dev:'👹 Dev modu: sesler kalın çıkar', kor:'🙈 Kör mod: kendini göremezsin', tekhak:'☝️ Tek hak: tekrar kayıt yok', simsek:'⚡ Şimşek: sadece 4 saniye', sozlu:'🗣️ Serbest konuşma açık'};
+const CAPS={normal:'', sincap:'🐿️ Sincap modu: ses incecik, video hızlı', dev:'👹 Dev modu: ses kalın, video ağır', kor:'🙈 Kör mod: kendini göremezsin', tekhak:'☝️ Tek hak: tekrar kayıt yok', simsek:'⚡ Şimşek: mimik sadece 4 saniye'};
+/* dublaj: mimik videosu ile ses aynı hızda oynar, böylece senkron bozulmaz */
+function dubMedia(video,voice){
+  const rate=voice&&voice.data?(FX[voice.fx]||1):1;
+  video.defaultPlaybackRate=video.playbackRate=rate;
+  return voice&&voice.data?[video,voiceAudio(voice)]:[video];
+}
 function onAssign(a){
   endTurn();
   S.submitted=false; S.phase=a.kind; S.assign=a; S.lastTick=-1; S.data=null; S.late=false;
   show('game');
   sfx('next');
-  $('#gRound').textContent='Tur '+(a.round+1)+'/'+a.total+(a.slots>1?' · Zincir '+(a.slot+1)+'/'+a.slots:'');
-  const body=$('#gBody'), rm=a.rmode, prev=a.prev;
-  const tag=CAPS[rm]?`<div class="mode-tag">${CAPS[rm]}</div>`:'';
-  if(a.kind==='write'||a.kind==='guess'){
-    const guess=a.kind==='guess';
-    let see='';
-    if(guess && prev && prev.type==='mime' && prev.data) see=`<div class="stage"><video id="clip" src="${mediaURL(prev.data)}" muted loop autoplay playsinline></video></div>`;
-    else if(guess && prev && prev.type==='voice' && prev.data) see=`<div class="done-bar"><button class="btn teal big" id="btnHear">🔊 Sesi dinle</button></div>`;
-    else if(guess) see='<div class="mode-tag">Kayıt gelmedi 😅 Aklına geleni yaz.</div>';
-    const cap=!guess?'Bir cümle yaz, arkadaşın onu canlandıracak':(prev&&prev.type==='voice'?'Bu ses ne anlatıyor? Tahmin et':'Bu mimik ne anlatıyor? Tahmin et');
-    body.innerHTML=`
-      <div class="prompt-box"><div class="cap">${cap}</div></div>
-      ${see}
-      <div class="write-card card tilt1" style="margin-top:18px">
-        <textarea id="wIn" maxlength="90" placeholder="${guess?'Ne olabilir?':'Örn. Dişçide uyuyakalan aslan'}"></textarea>
-        <div class="under"><span>${guess?'Aklına ilk gelen şeyi yaz':'Saçma ve canlandırılabilir olsun 😄'}</span><span id="wCnt">0/90</span></div>
-        <div class="done-bar">
-          ${guess?'':'<button class="btn ghost" id="btnDice" title="Rastgele öneri">🎲 Öner</button>'}
-          <button class="btn rose" id="btnSend">Gönder</button>
-        </div>
-      </div>
-      <div id="dots"></div>`;
-    const t=$('#wIn'); t.oninput=()=>$('#wCnt').textContent=t.value.length+'/90';
-    if($('#btnDice')) $('#btnDice').onclick=()=>{ t.value=PROMPTS[rnd(PROMPTS.length)]; t.oninput(); };
-    if($('#btnHear')) $('#btnHear').onclick=()=>play([voiceAudio(prev)]);
-    $('#btnSend').onclick=()=>submitWrite(a.kind);
-    startTimer(a.duration,a.endsAt,()=>submitWrite(a.kind,true));
-  }else{
-    const mime=a.kind==='mime';
-    const voice=mime && prev && prev.type==='voice' && prev.data ? prev : null;
-    const text=a.text||'(boş)';
-    const forced=rm==='sincap'||rm==='dev';
-    S.fx=forced?rm:'normal';
-    const cap=voice?'Mimik sende! Kayda basınca ses çalacak, yüzünle canlandır':(mime?'Mimik sende! Bunu yüzünle anlat':(rm==='sozlu'?'Ses sende! Bunu anlat':'Ses sende! Kelime söylemeden, sadece seslerle anlat'));
-    body.innerHTML=`
-      <div class="prompt-box"><div class="cap">${cap}</div>${voice?'':`<div class="txt">${esc(text)}</div>`}</div>
-      ${voice?'<div class="done-bar" style="margin-bottom:14px"><button class="btn teal" id="btnHear">🔊 Önce dinle</button></div>':''}
-      <div class="stage ${rm==='kor'&&mime?'blind':''}">
-        ${mime?'<video id="cam" class="mirror" autoplay muted playsinline></video>':'<div class="mic-face">🎤</div>'}
-        <div class="count" id="count"></div><div class="rec-tag" id="recTag" hidden>● KAYIT</div>
-      </div>
-      ${tag}
-      ${!mime&&!forced?'<div class="done-bar"><select class="field" id="fxSel" aria-label="Ses efekti"><option value="normal">Normal ses</option><option value="sincap">Sincap 🐿️</option><option value="dev">Dev 👹</option></select></div>':''}
-      <div class="done-bar"><button class="btn" id="btnRec">⏺ Kaydet</button><button class="btn ghost" id="btnPlay" disabled>▶ İzle / dinle</button></div>
-      <div class="done-bar"><button class="btn rose big" id="btnSend" disabled>Gönder</button></div>
-      <div id="dots"></div>`;
-    if(mime) $('#cam').srcObject=stream;
-    if(voice) $('#btnHear').onclick=()=>play([voiceAudio(voice)]);
-    if($('#fxSel')) $('#fxSel').onchange=e=>S.fx=e.target.value;
-    $('#btnRec').onclick=()=>{ if(S.stop) S.stop(); else countdown(voice); };
+  $('#gRound').textContent='Tur '+(a.round+1)+'/'+a.total+(a.slots>1?' · '+(a.slot+1)+'/'+a.slots:'');
+  const mime=a.kind==='mime', clip=!mime&&a.prev&&a.prev.data?a.prev:null;
+  const forced=a.rmode==='sincap'||a.rmode==='dev';
+  S.fx=forced?a.rmode:'normal';
+  const cap=mime?'Mimik sende! Kameraya bir mimik yap':(clip?'Ses sende! Bu mimiği seslendir':'Mimik gelmedi 😅');
+  $('#gBody').innerHTML=`
+    <div class="prompt-box"><div class="cap">${cap}</div></div>
+    ${mime||clip?`<div class="stage ${mime&&a.rmode==='kor'?'blind':''}">
+      ${mime?'<video id="cam" class="mirror" autoplay muted playsinline></video>':`<video id="clip" src="${mediaURL(clip.data)}" muted playsinline preload="auto"></video>`}
+      <div class="count" id="count"></div><div class="rec-tag" id="recTag" hidden>● KAYIT</div>
+    </div>`:''}
+    ${CAPS[a.rmode]?`<div class="mode-tag">${CAPS[a.rmode]}</div>`:''}
+    ${clip?'<div class="done-bar"><button class="btn teal" id="btnWatch">👀 Önce izle</button></div>':''}
+    ${clip&&!forced?'<div class="done-bar"><select class="field" id="fxSel" aria-label="Ses efekti"><option value="normal">Normal ses</option><option value="sincap">Sincap 🐿️</option><option value="dev">Dev 👹</option></select></div>':''}
+    ${mime||clip?`<div class="done-bar"><button class="btn" id="btnRec">⏺ Kaydet</button><button class="btn ghost" id="btnPlay" disabled>▶ İzle</button></div>`:''}
+    <div class="done-bar"><button class="btn rose big" id="btnSend" ${mime||clip?'disabled':''}>${mime||clip?'Gönder':'Geç'}</button></div>
+    <div id="dots"></div>`;
+  if(mime) $('#cam').srcObject=stream;
+  if(clip) $('#btnWatch').onclick=()=>play(dubMedia($('#clip'),null));
+  if($('#fxSel')) $('#fxSel').onchange=e=>S.fx=e.target.value;
+  if($('#btnRec')){
+    $('#btnRec').onclick=()=>{ if(S.stop) S.stop(); else countdown(); };
     $('#btnPlay').onclick=()=>{
-      if(!mime) return play([voiceAudio({data:S.data,fx:S.fx})]);
+      if(!mime) return play(dubMedia($('#clip'),{data:S.data,fx:S.fx}));
       const cam=$('#cam'); cam.srcObject=null; cam.classList.remove('mirror'); cam.src=mediaURL(S.data);
       $('.stage').classList.remove('blind');
-      play(voice?[cam,voiceAudio(voice)]:[cam]);
+      play([cam]);
     };
-    $('#btnSend').onclick=()=>submitMedia();
-    startTimer(a.duration,a.endsAt,()=>submitMedia(true));
   }
+  $('#btnSend').onclick=()=>submitMedia();
+  startTimer(a.duration,a.endsAt,()=>submitMedia(true));
   renderWaitDots();
 }
-function countdown(voice){
+function countdown(){
   const a=S.assign, mime=a.kind==='mime', token=S.token;
   stopPlayback(); S.recording=true; duck(true);
   if(mime){ const cam=$('#cam'); cam.removeAttribute('src'); cam.srcObject=stream; cam.classList.add('mirror'); cam.play().catch(()=>{}); if(a.rmode==='kor') $('.stage').classList.add('blind'); }
+  else{ try{ $('#clip').currentTime=0; }catch(e){} }
   $('#btnRec').disabled=true; $('#btnPlay').disabled=true; $('#btnSend').disabled=true;
   let n=3;
   (function step(){
     if(token!==S.token||S.submitted) return;
     if(n){ $('#count').textContent=n--; S.countdown=setTimeout(step,700); return; }
     $('#count').textContent=''; $('#recTag').hidden=false;
-    const limit=a.rmode==='simsek'?4000:REC_MS;
-    const au=voice?voiceAudio(voice):null;
-    const stop=record(a.kind,au?20000:limit,data=>{
+    const stop=record(a.kind, mime?(a.rmode==='simsek'?4000:REC_MS):REC_MS+4000, data=>{
       if(token!==S.token) return;
       S.stop=null; S.recording=false; stopPlayback(); duck(false);
       S.data=data;
@@ -1670,7 +1550,7 @@ function countdown(voice){
     });
     S.stop=stop;
     $('#btnRec').disabled=false; $('#btnRec').textContent='⏹ Durdur';
-    if(au) play([au],()=>setTimeout(stop,300));
+    if(!mime){ const v=$('#clip'); v.defaultPlaybackRate=v.playbackRate=1; play([v],()=>setTimeout(stop,300)); }
   })();
 }
 function submitMedia(auto){
@@ -1681,16 +1561,6 @@ function submitMedia(auto){
   endTurn();
   sfx(auto?'warn':'send');
   afterSubmit({t:'submit',round:a.round,slot:a.slot,kind:a.kind,data,fx:S.fx,skipped:!data});
-}
-function submitWrite(kind,auto){
-  if(S.submitted) return;
-  const t=($('#wIn')||{}).value||'';
-  const val=t.trim();
-  if(!val && !auto){ sfx('err'); toast('Boş gönderme 😅'); return; }
-  S.submitted=true; clearTimer();
-  const msg={t:'submit',round:S.assign.round,slot:S.assign.slot,kind,data:val||'(boş bıraktı)',skipped:!val};
-  sfx(auto?'warn':'send');
-  afterSubmit(msg);
 }
 function sendSubmit(msg){
   if(isHost) hostReceiveSubmit(myId,msg); else net.toHost(msg);
@@ -1727,77 +1597,48 @@ function renderReveal(){
   if(!room||!room.albums) return;
   const al=room.albums;
   const ai=clamp(room.revealAlbum||0,0,al.length-1);
-  const A=al[ai];
-  const owner=room.players.find(p=>p.id===A.owner)||{name:'?',avatar:{face:0,color:0}};
-  $('#revTitle').textContent='Albüm '+(ai+1)+'/'+al.length+((room.chains||1)>1?' · Zincir '+((A.chain||0)+1):'');
-  $('#revOwner').innerHTML=`<div class="rev-owner"><div class="av">${avatarSVG(owner.avatar)}</div><span>${esc(owner.name)} bu zinciri başlattı</span></div>`;
-  // sekmeler
-  $('#albumTabs').innerHTML=al.map((a,i)=>{
-    const o=room.players.find(p=>p.id===a.owner)||{name:'?',avatar:{face:0,color:0}};
-    return `<button class="album-tab ${i===ai?'on':''}" data-i="${i}"><div class="av">${avatarSVG(o.avatar)}</div>${esc(o.name)}${(room.chains||1)>1?' <small style="opacity:.7">#'+((a.chain||0)+1)+'</small>':''}</button>`;
-  }).join('');
-  $$('#albumTabs .album-tab').forEach(b=>b.onclick=()=>{ if(isHost){ HOST.revealAlbum=+b.dataset.i; hostBroadcastRoom(); } else { toast('Albümü sadece oda sahibi değiştirir'); } });
-  // zincir
-  const chain=$('#chain');
-  const key=ai+'|'+A.links.length;
+  const A=al[ai]; if(!A) return;
+  const who=id=>room.players.find(p=>p.id===id)||{name:'?',avatar:{face:0,color:0}};
+  const owner=who(A.owner);
+  const key=ai+'|'+al.length+'|'+room.code;
   if(key===revKey) return;            // oynayan video yeniden çizilip kesilmesin
   revKey=key; stopPlayback();
-  chain.innerHTML=A.links.map((l,idx)=>{
-    const p=room.players.find(x=>x.id===l.by)||{name:'?',avatar:{face:0,color:0}};
-    const who=`<div class="who"><div class="av">${avatarSVG(p.avatar)}</div><span>${esc(p.name)}</span></div>`;
-    let inner='';
-    if(l.type==='text') inner=`<div class="bubble">${esc(l.data)}</div>`;
-    else if(!l.data) inner='<div class="bubble">(kayıt yapılmamış)</div>';
-    else{
-      const dub=l.type==='mime'&&idx>0&&A.links[idx-1].type==='voice'&&A.links[idx-1].data;
-      inner=`<div class="bubble media">${l.type==='mime'?`<video src="${mediaURL(safeMedia(l.data,'mime')||'data:video/webm;base64,AA==')}" muted playsinline preload="auto"></video>`:''}<div class="row"><button class="btn teal" data-play="${idx}">${l.type==='voice'?'🔊 Dinle':(dub?'▶ Dublajlı izle':'▶ İzle')}</button><button class="btn ghost save" data-dl="${idx}" aria-label="Kaydı indir">⬇</button></div></div>`;
-    }
-    return `<div class="link ${l.type==='text'?'text':'media'} ${idx===0?'first':''} ${l.skipped?'skipped':''}" style="animation-delay:${idx*0.18}s">${who}${inner}</div>`;
-  }).join('');
-  $$('#chain [data-play]').forEach(b=>b.onclick=()=>{
-    const idx=+b.dataset.play, l=A.links[idx], before=A.links[idx-1];
-    if(l.type==='voice') return play([voiceAudio(l)]);
-    const v=b.closest('.bubble').querySelector('video');
-    play(before&&before.type==='voice'&&before.data?[v,voiceAudio(before)]:[v]);
-  });
-  $$('#chain [data-dl]').forEach(b=>b.onclick=()=>downloadClip(A,+b.dataset.dl));
-  // zincir öğeleri belirdikçe ses çal
-  revTimers.forEach(clearTimeout); revTimers=[];
-  A.links.forEach((l,idx)=>{ revTimers.push(setTimeout(()=>sfx(l.type==='text'?'pop':'reveal'),idx*180+120)); });
-  // kontroller
-  const c=$('#revControls');
-  if(isHost){
-    const last=ai>=al.length-1;
-    c.innerHTML=`
-      ${ai>0?'<button class="btn ghost" id="revPrev">◀ Önceki</button>':''}
-      ${!last?'<button class="btn teal" id="revNext">Sonraki albüm ▶</button>':''}
-      <button class="btn rose" id="revAgain">Tekrar oyna</button>
-      <button class="btn ghost" id="revExit">Çık</button>
-      <div class="dl-row"><button class="btn teal" id="dlVideo">🎬 Bu albümü video indir</button><button class="btn teal" id="dlVideoAll">🎬 Tüm oyunu video indir</button><button class="btn" id="dlAlbum">⬇ Albüm resmi</button><button class="btn ghost" id="dlAll">⬇ Tüm kayıtlar (ZIP)</button></div>`;
-    if($('#revPrev')) $('#revPrev').onclick=()=>{ HOST.revealAlbum=ai-1; hostBroadcastRoom(); };
-    if($('#revNext')) $('#revNext').onclick=()=>{ HOST.revealAlbum=ai+1; hostBroadcastRoom(); confetti(18); };
-    $('#revAgain').onclick=hostPlayAgain;
-    $('#revExit').onclick=()=>leaveRoom();
-    $('#dlAlbum').onclick=()=>downloadAlbum(A,owner);
-    $('#dlAll').onclick=()=>downloadAll();
-    $('#dlVideo').onclick=()=>downloadVideo([A],'sesmimik-'+safeName(owner.name));
-    $('#dlVideoAll').onclick=()=>downloadVideo(al,'sesmimik-oyun-'+(room.code||''));
-  }else{
-    c.innerHTML=`<div style="color:var(--ink2)">Albümleri oda sahibi gezdiriyor…</div><button class="btn ghost" id="revExit">Çık</button>
-      <div class="dl-row"><button class="btn teal" id="dlVideo">🎬 Bu albümü video indir</button><button class="btn teal" id="dlVideoAll">🎬 Tüm oyunu video indir</button><button class="btn" id="dlAlbum">⬇ Albüm resmi</button><button class="btn ghost" id="dlAll">⬇ Tüm kayıtlar (ZIP)</button></div>`;
-    $('#revExit').onclick=()=>leaveRoom();
-    $('#dlAlbum').onclick=()=>downloadAlbum(A,owner);
-    $('#dlAll').onclick=()=>downloadAll();
-    $('#dlVideo').onclick=()=>downloadVideo([A],'sesmimik-'+safeName(owner.name));
-    $('#dlVideoAll').onclick=()=>downloadVideo(al,'sesmimik-oyun-'+(room.code||''));
+  $('#revTitle').textContent='Video '+(ai+1)+'/'+al.length;
+  $('#revOwner').innerHTML=`<div class="rev-owner"><div class="av">${avatarSVG(owner.avatar)}</div><span>${esc(owner.name)} mimik yaptı</span></div>`;
+  $('#albumTabs').innerHTML=al.map((a,i)=>{ const o=who(a.owner); return `<button class="album-tab ${i===ai?'on':''}" data-i="${i}"><div class="av">${avatarSVG(o.avatar)}</div>${esc(o.name)}${(room.chains||1)>1?' <small style="opacity:.7">#'+((a.chain||0)+1)+'</small>':''}</button>`; }).join('');
+  $$('#albumTabs .album-tab').forEach(b=>b.onclick=()=>{ if(isHost){ HOST.revealAlbum=+b.dataset.i; hostBroadcastRoom(); } else toast('Videoyu sadece oda sahibi değiştirir'); });
+  const [m,v]=A.links, dubber=v?who(v.by):{name:'?'};
+  const clip=m&&m.data&&safeMedia(m.data,'mime'), voice=v&&v.data&&safeMedia(v.data,'voice')?v:null;
+  $('#chain').innerHTML=`<div class="card show-card">
+      ${clip?`<video id="revVideo" src="${mediaURL(clip)}" muted playsinline preload="auto"></video>`:'<div class="mode-tag">Mimik gelmedi 😅</div>'}
+      <div class="credit">🎭 ${esc(owner.name)} &nbsp;·&nbsp; 🎤 ${voice?esc(dubber.name):'ses gelmedi'}</div>
+      ${clip?'<button class="btn teal big" id="revPlay">▶ Tekrar izle</button>':''}
+    </div>`;
+  if(clip){
+    const go=()=>play(dubMedia($('#revVideo'),voice));
+    $('#revPlay').onclick=go;
+    revTimers.forEach(clearTimeout); revTimers=[setTimeout(()=>{ if(revKey===key&&$('#revVideo')) go(); },900)];   // herkeste kendiliğinden oynar
   }
+  sfx('reveal');
+  const c=$('#revControls'), last=ai>=al.length-1;
+  c.innerHTML=(isHost
+      ?`${ai>0?'<button class="btn ghost" id="revPrev">◀ Önceki</button>':''}${!last?'<button class="btn teal" id="revNext">Sonraki video ▶</button>':''}<button class="btn rose" id="revAgain">Tekrar oyna</button>`
+      :'<div style="color:var(--ink2)">Videoları oda sahibi gösteriyor…</div>')
+    +`<button class="btn ghost" id="revExit">Çık</button>
+      <div class="dl-row"><button class="btn teal" id="dlVideo">🎬 Bu videoyu indir</button><button class="btn teal" id="dlVideoAll">🎬 Hepsini tek video indir</button><button class="btn ghost" id="dlAll">⬇ Ham kayıtlar (ZIP)</button></div>`;
+  if($('#revPrev')) $('#revPrev').onclick=()=>{ HOST.revealAlbum=ai-1; hostBroadcastRoom(); };
+  if($('#revNext')) $('#revNext').onclick=()=>{ HOST.revealAlbum=ai+1; hostBroadcastRoom(); confetti(18); };
+  if($('#revAgain')) $('#revAgain').onclick=hostPlayAgain;
+  $('#revExit').onclick=()=>leaveRoom();
+  $('#dlVideo').onclick=()=>downloadVideo([A],'sesmimik-'+safeName(owner.name));
+  $('#dlVideoAll').onclick=()=>downloadVideo(al,'sesmimik-oyun-'+(room.code||''));
+  $('#dlAll').onclick=()=>downloadAll();
 }
 
 /* =========================================================
-   İNDİRME — çizimleri ve albümleri PNG olarak kaydet
-   Her şey tarayıcıda yapılır; sunucuya bir şey gönderilmez.
+   İNDİRME — her şey tarayıcıda yapılır; sunucuya bir şey gönderilmez.
    ========================================================= */
-function safeName(t){ return String(t||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').replace(/İ/g,'I').replace(/[^\w\- ]+/g,'').trim().replace(/\s+/g,'-').slice(0,40)||'cizim'; }
+function safeName(t){ return String(t||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').replace(/İ/g,'I').replace(/[^\w\- ]+/g,'').trim().replace(/\s+/g,'-').slice(0,40)||'kayit'; }
 function saveBlob(blob,filename){
   const url=URL.createObjectURL(blob);
   const a=document.createElement('a'); a.href=url; a.download=filename; a.rel='noopener';
@@ -1806,82 +1647,9 @@ function saveBlob(blob,filename){
   /* Çok kısa sürede iptal edilirse bazı tarayıcılar (Safari/Firefox/mobil) indirmeyi yarım bırakır */
   setTimeout(()=>{ a.remove(); URL.revokeObjectURL(url); },60000);
 }
-function loadImg(src){ return new Promise((res,rej)=>{ const im=new Image(); im.onload=()=>res(im); im.onerror=()=>rej(new Error('görsel yüklenemedi')); im.src=src; }); }
-function canvasToBlob(cvs,type='image/png'){ return new Promise((res,rej)=>cvs.toBlob(b=>b?res(b):rej(new Error('görsel oluşturulamadı')),type)); }
-function wrapLines(c,text,maxW){
-  const words=String(text).split(/\s+/), lines=[]; let cur='';
-  for(const w of words){
-    const t=cur?cur+' '+w:w;
-    if(c.measureText(t).width<=maxW||!cur){ 
-      if(c.measureText(t).width>maxW){ // tek kelime çok uzunsa harfe böl
-        let part=''; for(const ch of t){ if(c.measureText(part+ch).width>maxW){ lines.push(part); part=ch; } else part+=ch; } cur=part;
-      } else cur=t;
-    } else { lines.push(cur); cur=w; }
-  }
-  if(cur) lines.push(cur); return lines;
-}
 function playerName(id){ const p=(room&&room.players||[]).find(x=>x.id===id); return p?p.name:'?'; }
 
 function clipName(l,i){ const ext=l.data.slice(0,40).includes('mp4')?(l.type==='voice'?'m4a':'mp4'):(l.data.slice(0,40).includes('ogg')?'ogg':'webm'); return (l.type==='voice'?'ses':'mimik')+'-'+(i+1)+'-'+safeName(playerName(l.by))+'.'+ext; }
-function downloadClip(album,idx){
-  const l=album.links[idx]; if(!l||!l.data){ toast('İndirilecek kayıt yok'); return; }
-  saveBlob(dataBlob(l.data),'sesmimik-'+clipName(l,idx)); sfx('pop'); toast('Kayıt indirildi');
-}
-
-/* Albüm: yazılar ve çizimler alt alta tek uzun görsel */
-async function renderAlbumCanvas(album,ownerName){
-  const W=900, PAD=28, GAP=22, TXT_W=W-2*PAD-40;
-  // önce ölçüm
-  const meas=document.createElement('canvas').getContext('2d'); meas.font='800 30px Nunito, system-ui, sans-serif';
-  const items=[]; let H=110;
-  for(const raw of album.links){
-    const who=playerName(raw.by);
-    const l=raw.type==='text'?raw:{data:raw.data?(raw.type==='voice'?'🎤 Ses kaydı':'🎭 Mimik videosu'):'(kayıt yapılmamış)'};
-    const lines=wrapLines(meas,l.data,TXT_W); items.push({k:'text',lines,who,first:items.length===0}); H+=lines.length*38+44+GAP+30;
-  }
-  H+=70;
-  const c=document.createElement('canvas'); c.width=W; c.height=Math.min(H,16000);
-  const g=c.getContext('2d');
-  g.fillStyle='#F2EBDD'; g.fillRect(0,0,W,c.height);
-  // nokta deseni
-  g.fillStyle='rgba(30,42,74,.13)'; for(let y=13;y<c.height;y+=26) for(let x=13;x<W;x+=26){ g.fillRect(x,y,2,2); }
-  // başlık
-  g.fillStyle='#1E2A4A'; g.font='400 44px "Bagel Fat One", Nunito, system-ui, sans-serif'; g.textBaseline='alphabetic';
-  g.fillText('Ses Bende, Mimik Sende',PAD,62);
-  g.font='800 20px Nunito, system-ui, sans-serif'; g.fillStyle='#37456e';
-  g.fillText(ownerName+' bu zinciri başlattı',PAD,92);
-  let y=110;
-  for(const it of items){
-    g.font='800 15px Nunito, system-ui, sans-serif'; g.fillStyle='#37456e'; g.textBaseline='alphabetic';
-    g.fillText(it.who,PAD,y+16); y+=26;
-    if(it.k==='draw'){
-      const w=W-2*PAD;
-      g.fillStyle='#1E2A4A'; g.fillRect(PAD-4,y-4+4,w+8,it.h+8+0); 
-      g.fillStyle='#fff'; g.fillRect(PAD,y,w,it.h); g.drawImage(it.im,PAD,y,w,it.h);
-      y+=it.h+GAP;
-    }else{
-      const bh=it.lines.length*38+30;
-      g.fillStyle='#1E2A4A'; g.beginPath(); g.roundRect?g.roundRect(PAD-3,y-3+5,W-2*PAD+6,bh+6,18):g.rect(PAD-3,y+2,W-2*PAD+6,bh+6); g.fill();
-      g.fillStyle=it.first?'#FFC53D':(it.dim?'#e9dfcb':'#FFFCF5'); g.beginPath(); g.roundRect?g.roundRect(PAD,y,W-2*PAD,bh,16):g.rect(PAD,y,W-2*PAD,bh); g.fill();
-      g.fillStyle='#1E2A4A'; g.font=(it.first?'400':'800')+' 30px '+(it.first?'"Bagel Fat One", ':'')+'Nunito, system-ui, sans-serif'; g.textBaseline='top';
-      it.lines.forEach((ln,i)=>g.fillText(ln,PAD+20,y+18+i*38)); g.textBaseline='alphabetic';
-      y+=bh+GAP;
-    }
-  }
-  g.fillStyle='#37456e'; g.font='700 16px Nunito, system-ui, sans-serif'; g.textAlign='right';
-  g.fillText('by yanardağ',W-PAD,c.height-24);
-  return c;
-}
-async function downloadAlbum(album,owner){
-  if(!album||!album.links||!album.links.length){ toast('Albüm boş'); return; }
-  try{
-    toast('Albüm hazırlanıyor…');
-    const c=await renderAlbumCanvas(album,owner.name||'?');
-    saveBlob(await canvasToBlob(c),'sesmimik-album-'+safeName(owner.name)+(room.chains>1?'-z'+((album.chain||0)+1):'')+'.png');
-    sfx('pop'); toast('Albüm indirildi');
-  }catch(e){ toast('Albüm indirilemedi: '+(e.message||e)); }
-}
-
 /* Hepsi: çok dosya yerine tek bir ZIP (kendi yazdığımız, sıkıştırmasız ZIP; kütüphane gerekmez) */
 const CRC_T=(()=>{ const t=new Uint32Array(256); for(let n=0;n<256;n++){ let c=n; for(let k=0;k<8;k++) c=c&1?0xEDB88320^(c>>>1):c>>>1; t[n]=c>>>0; } return t; })();
 function crc32(u8){ let c=0xFFFFFFFF; for(let i=0;i<u8.length;i++) c=CRC_T[(c^u8[i])&255]^(c>>>8); return (c^0xFFFFFFFF)>>>0; }
@@ -1905,20 +1673,13 @@ function zipStore(files){   // files: [{name, data:Uint8Array}]
   return new Blob(parts,{type:'application/zip'});
 }
 async function downloadAll(){
-  const al=(room&&room.albums)||[]; if(!al.length){ toast('İndirilecek albüm yok'); return; }
+  const al=(room&&room.albums)||[]; if(!al.length){ toast('İndirilecek kayıt yok'); return; }
   try{
-    toast('Tüm albümler hazırlanıyor…');
-    const files=[]; const used=new Set();
-    for(let i=0;i<al.length;i++){
-      const o=(room.players.find(p=>p.id===al[i].owner))||{name:'?'};
-      const c=await renderAlbumCanvas(al[i],o.name||'?');
-      const b=await canvasToBlob(c);
-      let nm='album-'+String(i+1).padStart(2,'0')+'-'+safeName(o.name)+((room.chains||1)>1?'-z'+((al[i].chain||0)+1):'')+'.png'; while(used.has(nm)) nm='x-'+nm; used.add(nm);
-      files.push({name:nm,data:new Uint8Array(await b.arrayBuffer())});
-      // kayıtlar da klasörde
-      for(let k=0;k<al[i].links.length;k++){ const l=al[i].links[k]; if(l.type!=='text'&&l.data) files.push({name:'kayitlar/album'+(i+1)+'-'+clipName(l,k),data:new Uint8Array(await dataBlob(l.data).arrayBuffer())}); }
-    }
-    saveBlob(zipStore(files),'sesmimik-'+(room.code||'oyun')+'.zip'); sfx('fanfare'); toast(al.length+' albüm indirildi (ZIP)');
+    const files=[];
+    for(let i=0;i<al.length;i++)
+      for(let k=0;k<al[i].links.length;k++){ const l=al[i].links[k]; if(l.data) files.push({name:'video'+(i+1)+'-'+clipName(l,k),data:new Uint8Array(await dataBlob(l.data).arrayBuffer())}); }
+    if(!files.length){ toast('İndirilecek kayıt yok'); return; }
+    saveBlob(zipStore(files),'sesmimik-'+(room.code||'oyun')+'.zip'); sfx('fanfare'); toast('Kayıtlar indirildi (ZIP)');
   }catch(e){ toast('İndirilemedi: '+(e.message||e)); }
 }
 
@@ -1939,7 +1700,7 @@ async function downloadVideo(albums,fileName){
   const silent=AUD.ctx.createGain(); silent.gain.value=0; silent.connect(dest);
   const osc=AUD.ctx.createOscillator(); osc.connect(silent); osc.start();   // ses izi boşken de aksın
   let frame=null, timer=0, rec=null;
-  const draw=(who,title,text,video)=>()=>{
+  const draw=(who,title,note,video)=>()=>{
     g.fillStyle='#F2EBDD'; g.fillRect(0,0,640,640);
     g.textAlign='center'; g.textBaseline='middle';
     g.fillStyle='#1E2A4A'; g.font='400 34px "Bagel Fat One", Nunito, system-ui, sans-serif'; g.fillText(title,320,48);
@@ -1947,11 +1708,8 @@ async function downloadVideo(albums,fileName){
     if(video&&video.videoWidth){
       const s=Math.min(600/video.videoWidth,450/video.videoHeight), w=video.videoWidth*s, h=video.videoHeight*s, x=320-w/2, y=345-h/2;
       g.fillStyle='#1E2A4A'; g.fillRect(x-5,y-5,w+10,h+10); g.drawImage(video,x,y,w,h);
-    }else if(text){
-      g.font='800 36px Nunito, system-ui, sans-serif';
-      const lines=wrapLines(g,text,540), top=340-(lines.length-1)*24;
-      g.fillStyle='#FFC53D'; g.fillRect(30,top-50,580,(lines.length-1)*48+100);
-      g.fillStyle='#1E2A4A'; lines.forEach((ln,i)=>g.fillText(ln,320,top+i*48));
+    }else if(note){
+      g.font='800 30px Nunito, system-ui, sans-serif'; g.fillStyle='#1E2A4A'; g.fillText(note,320,340);
     }
     g.font='700 16px Nunito, system-ui, sans-serif'; g.fillStyle='#37456e'; g.fillText('Ses Bende, Mimik Sende · by yanardağ',320,614);
   };
@@ -1972,26 +1730,20 @@ async function downloadVideo(albums,fileName){
     frame(); timer=setInterval(()=>frame(),40);
     rec.start(1000);
     for(let a=0;a<list.length;a++){
-      const A=list[a];
+      const [m,voice]=list[a].links;
       toast('🎬 Video hazırlanıyor '+(a+1)+'/'+list.length+' — bu sayfayı açık tut');
-      frame=draw(A.owner+' bu zinciri başlattı','Albüm '+(a+1),''); await sleep(1500);
-      for(let i=0;i<A.links.length;i++){
-        const l=A.links[i], before=A.links[i-1];
-        toast('🎬 Video hazırlanıyor '+(a+1)+'/'+list.length+' · adım '+(i+1)+'/'+A.links.length);
-        if(l.type==='text'){ frame=draw(l.who,i===0?'✍️ Yazdı':'🤔 Tahmin etti',l.data); await sleep(3000); }
-        else if(!l.data){ frame=draw(l.who,l.type==='voice'?'🎤 Ses':'🎭 Mimik','(kayıt yapılmamış)'); await sleep(1500); }
-        else if(l.type==='voice'){ frame=draw(l.who,'🎤 Seslendirdi','🔊 ♪ ♫ ♪'); const ms=await sound(l).catch(()=>1500); await sleep(ms+500); }
-        else{
-          const v=document.createElement('video'); v.muted=true; v.playsInline=true; v.preload='auto'; v.src=mediaURL(l.data);
-          await new Promise(r=>{ v.onloadeddata=r; v.onerror=r; setTimeout(r,4000); });
-          frame=draw(l.who,'🎭 Mimik yaptı','',v);
-          const ended=new Promise(r=>{ v.onended=r; v.onerror=r; setTimeout(r,22000); });
-          v.play().catch(()=>{});
-          let ms=0;
-          if(before&&before.type==='voice'&&before.data) ms=await sound(before).catch(()=>0);
-          await Promise.all([ended,sleep(ms)]); await sleep(500);
-        }
-      }
+      const credit='🎭 '+list[a].owner+'   ·   🎤 '+(voice&&voice.data?voice.who:'ses gelmedi');
+      if(!m||!m.data){ frame=draw(credit,'Video '+(a+1),'Mimik gelmedi'); await sleep(1500); continue; }
+      const v=document.createElement('video'); v.muted=true; v.playsInline=true; v.preload='auto'; v.src=mediaURL(m.data);
+      await new Promise(r=>{ v.onloadeddata=r; v.onerror=r; setTimeout(r,4000); });
+      v.defaultPlaybackRate=v.playbackRate=voice&&voice.data?(FX[voice.fx]||1):1;
+      frame=draw(credit,'Video '+(a+1),'',v);
+      await sleep(600);
+      const ended=new Promise(r=>{ v.onended=r; v.onerror=r; setTimeout(r,22000); });
+      v.play().catch(()=>{});
+      let ms=0;
+      if(voice&&voice.data) ms=await sound(voice).catch(()=>0);
+      await Promise.all([ended,sleep(ms)]); await sleep(800);
     }
     const done=new Promise(r=>rec.onstop=r); rec.stop(); await done;
     const base=(rec.mimeType||type||'video/webm').split(';')[0];
